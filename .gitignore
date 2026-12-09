@@ -1,8 +1,8 @@
-<<<<<<< HEAD
-alembic/
 .env
-*-*.txt
-=======
+*.txt
 __pycache__/
 *.py[cod]
 .venv/
+*.db
+.coverage
+

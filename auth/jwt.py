@@ -7,8 +7,6 @@ from datetime import timedelta, datetime, UTC
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.database import get_db
-
-from app.database import Session
 from models.user_model import User
 from core.config import settings
 
